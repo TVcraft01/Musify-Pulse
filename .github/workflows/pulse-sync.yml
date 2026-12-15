@@ -24,7 +24,8 @@ jobs:
           echo "9357f54eb2abc694354315bea742780a8e91df1f16b4cdb5ca96ec0229eec612  /tmp/pulse-overlay.tar.gz" | sha256sum -c -
           tar -xzf /tmp/pulse-overlay.tar.gz -C .
           rm -f fastlane/metadata/android/en-US/changelogs/190.txt fastlane/metadata/android/en-US/changelogs/191.txt
-          rm -f .github/workflows/pulse-sync.yml
+          rm -rf .github/workflows
+          git checkout -- .github/workflows
           git config user.name "TVcraft01"
           git config user.email "tvcraft06@gmail.com"
           git add -A
