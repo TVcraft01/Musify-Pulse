@@ -1,0 +1,456 @@
+{
+  "about": "Info",
+  "accentChangeMsg": "Colore principale cambiato con successo",
+  "accentColor": "Colore principale",
+  "add": "Aggiungi",
+  "addPlaylist": "Aggiungi playlist",
+  "addToLikedPlaylists": "Aggiungi alle playlist preferite",
+  "addToLikedSongs": "Aggiungi ai brani preferiti",
+  "addToPlaylist": "Aggiungi alla playlist",
+  "addToQueue": "Aggiungi in coda",
+  "addedPlaylists": "Playlist aggiunte",
+  "addedSuccess": "Aggiunto con successo",
+  "addedToLikedSongs": "Aggiunto a brani che ti piacciono",
+  "album": "Album",
+  "albums": "Album",
+  "allSongs": "Tutte le canzoni",
+  "alreadyDownloading": "Già in download",
+  "annualRecap": "Riepilogo annuale",
+  "appUpdateIsAvailable": "Aggiornamento app disponibile",
+  "artist": "Artista",
+  "artistNotFound": "Artista non trovato. Controlla i log oppure riprova.",
+  "artists": "Artisti",
+  "audioQuality": "Qualità audio",
+  "audioQualityBadge": "Mostra distintivo di qualità di audio",
+  "audioQualityBadgeDescription": "Mostra un piccolo badge bitrate/codec sull'arte che sta giocando.",
+  "audioQualityHigh": "Alta",
+  "audioQualityLow": "Bassa",
+  "audioQualityMedium": "Media",
+  "audioQualityMsg": "Qualità audio cambiata con successo",
+  "automaticSongPicker": "Suggerimento automatico brani",
+  "automaticSongPickerDescription": "Riproduci automaticamente un brano casuale al termine della traccia corrente.",
+  "automaticUpdateChecks": "Controllo automatico degli aggiornamenti",
+  "automaticUpdateChecksDescription": "Controlla automaticamente gli aggiornamenti dell'app all'avvio.",
+  "back": "Indietro",
+  "backToFavorites": "Torna ai preferiti",
+  "backedupSuccess": "Dati salvati con successo",
+  "backupError": "Errore durante il salvataggio dei dati",
+  "backupUserData": "Backup dati utente",
+  "becomeSponsor": "Diventa uno sponsor",
+  "cacheMsg": "Cache pulita con successo",
+  "cancel": "Annulla",
+  "cancellingDownload": "Annullamento del download...",
+  "checkForUpdates": "Controllare gli aggiornamenti?",
+  "chooseBackupDir": "Scegli la cartella di backup",
+  "chooseBackupFiles": "Seleziona i file per il backup",
+  "chooseCsvFile": "Scegli file CSV",
+  "clear": "Pulisci",
+  "clearCache": "Pulisci cache",
+  "clearListeningStats": "Cancella statistiche di ascolto",
+  "clearListeningStatsQuestion": "Questo eliminerà le statistiche di ascolto Time Machine memorizzate su questo dispositivo. Continuare?",
+  "clearQueue": "Elimina coda",
+  "clearQueueQuestion": "Sei sicuro di voler svuotare la coda?",
+  "clearRecentlyPlayed": "Cancella cronologia ascolti recenti",
+  "clearRecentlyPlayedQuestion": "Sei sicuro di voler cancellare la cronologia degli ascolti recenti?",
+  "clearSearchHistory": "Cancella cronologia ricerche",
+  "clearSearchHistoryQuestion": "Sei sicuro di voler cancellare la cronologia delle ricerche?",
+  "confirm": "Conferma",
+  "confirmation": "Conferma",
+  "copy": "Copia",
+  "copyLogs": "Copia log",
+  "copyLogsNoLogs": "Nessun log da copiare",
+  "copyLogsSuccess": "Log copiati con successo",
+  "create": "Crea",
+  "createFolder": "Crea cartella",
+  "custom": "Personalizza",
+  "customPlaylistImgUrl": "Link immagine playlist personalizzata",
+  "customPlaylistName": "Nome playlist personalizzata",
+  "customPlaylists": "Playlist personalizzate",
+  "dateAdded": "Data di inserimento",
+  "default_": "Predefinito",
+  "delete": "Elimina",
+  "deleteDownloads": "Elimina download",
+  "deleteDownloadsQuestion": "Sei sicuro di voler eliminare tutti i download?",
+  "deleteFolder": "Elimina cartella",
+  "deleteFolderQuestion": "Sei sicuro di voler eliminare questa cartella? Le playlist all'interno saranno spostate nella libreria principale.",
+  "deletePlaylist": "Cancella playlist",
+  "download": "Scarica",
+  "downloadAppUpdate": "Scarica aggiornamento app",
+  "downloadCancelled": "Download annullato",
+  "downloadFailed": "Download non riuscito",
+  "downloadPlaylist": "Scarica playlist",
+  "downloadsDeleted": "Download eliminati con successo",
+  "dynamicColor": "Colore primario dinamico (Android 12+)",
+  "dynamicColorDescription": "Utilizzare i colori accento dal vostro tema di sistema Android.",
+  "editFolder": "Modifica cartella",
+  "editPlaylist": "Modifica playlist",
+  "emptyFolderMsg": "Questa cartella è vuota. Aggiungi playlist per organizzare la tua musica.",
+  "enableUpdateChecksDescription": "Vuoi che Musify controlli automaticamente gli aggiornamenti dalle versioni di GitHub? Puoi sempre controllare manualmente gli aggiornamenti dalle impostazioni",
+  "endOfSong": "Fine del brano",
+  "enterFolderName": "Inserisci un nome per la cartella",
+  "enterPlaylistName": "Inserisci il nome della playlist",
+  "equalizer": "Equalizzatore",
+  "equalizerAndroidOnly": "Equalizzatore disponibile solo su Android.",
+  "equalizerBands": "Bande",
+  "equalizerDisabledHint": "Le regolazioni delle bande sono disattivate.",
+  "equalizerEnable": "Abilita equalizzatore",
+  "equalizerEnabledHint": "Le regolazioni delle bande sono attive.",
+  "equalizerInitFailed": "L'equalizzatore non può essere inizializzato ora. Prova a riprodurre un brano e riapri questa pagina.",
+  "equalizerPresetBalanced": "Equilibrato",
+  "equalizerPresetBassBoost": "Potenziamento dei bassi",
+  "equalizerPresetElectronic": "Elettronica",
+  "equalizerPresetPop": "Pop",
+  "equalizerPresetRock": "Rock",
+  "equalizerPresetTrebleBoost": "Esalta gli alti",
+  "equalizerPresetVocal": "Voce",
+  "equalizerPresets": "Profili",
+  "equalizerResetBands": "Reimposta bande",
+  "error": "Si è verificato un errore. Controlla i log o riprova.",
+  "externalRecommendations": "Raccomandazioni esterne",
+  "externalRecommendationsDescription": "Usa l'algoritmo esterno per i suggerimenti invece di quello di Musify.",
+  "failedPlayingRadio": "Riproduzione della stazione radio non riuscita",
+  "failedToLoadPlaylist": "Errore caricamento playlist",
+  "fieldsNotEmpty": "Tutti i campi devono essere riempiti",
+  "folderAlreadyExists": "Esiste già una cartella con questo nome",
+  "folderDeleted": "Cartella eliminata correttamente",
+  "folderName": "Nome cartella",
+  "folderUpdated": "Cartella aggiornata con successo",
+  "goToArtist": "Vai all'artista",
+  "home": "Home",
+  "hours": "Ore",
+  "imagePicked": "Immagine selezionata",
+  "importPlaylist": "Importa playlist",
+  "importSpotifyPlaylist": "Importa playlist da Spotify",
+  "importSpotifyPlaylistInstructions": "Esporta la tua playlist Spotify come CSV su chosic.com/spotify-playlist-exporter/, quindi scegli il file o incolla il contenuto qui sotto. Musify cercherà YouTube per ogni canzone.",
+  "importSpotifyPlaylistTitle": "Importa playlist di Spotify",
+  "invalidYouTubePlaylist": "Playlist YouTube non valida",
+  "language": "Lingua",
+  "languageDe": "Tedesco",
+  "languageEl": "Greco",
+  "languageEn": "Inglese",
+  "languageEs": "Spagnolo",
+  "languageEt": "Estone",
+  "languageFr": "Francese",
+  "languageHe": "Ebraico",
+  "languageHi": "Hindi",
+  "languageHu": "Ungherese",
+  "languageId": "Indonesiano",
+  "languageIt": "Italiano",
+  "languageJa": "Giapponese",
+  "languageKo": "Coreano",
+  "languageMsg": "Lingua cambiata con successo",
+  "languagePl": "Polacco",
+  "languagePt": "Portoghese",
+  "languageRu": "Russo",
+  "languageSv": "Svedese",
+  "languageTa": "Tamil",
+  "languageTr": "Turco",
+  "languageUk": "Ucraino",
+  "languageZh": "Cinese (semplificato)",
+  "languageZhHant": "Cinese (tradizionale)",
+  "library": "Libreria",
+  "licenses": "Licenze",
+  "likedPlaylists": "Playlist preferite",
+  "likedSongs": "Brani preferiti",
+  "linkCopied": "Link della playlist copiato negli appunti",
+  "listeningStats": "Statistiche di ascolto",
+  "listeningStatsCleared": "Statistiche di ascolto eliminate",
+  "listeningStatsDescription": "Traccia le statistiche di ascolto locale per riepiloghi mensili e annuali.",
+  "loading": "Caricamento",
+  "lyrics": "Testo",
+  "lyricsNotAvailable": "Testo non disponibile",
+  "makeOffline": "Rendi disponibile offline",
+  "minutes": "Minuti",
+  "minutesListened": "minuti ascoltati",
+  "monthlyListeners": "ascoltatori mensili",
+  "moreOptions": "Più opzioni",
+  "mostPlayed": "Più riprodotti",
+  "moveToFolder": "Sposta nella cartella",
+  "name": "Nome",
+  "newAnnouncement": "Nuovo annuncio pubblicato",
+  "newFolder": "Nuova cartella",
+  "no": "No",
+  "noCustomPlaylists": "Non hai ancora creato playlist personalizzate",
+  "noFolders": "Nessuna cartella creata ancora",
+  "noListeningStats": "Ancora nessuna statistica di ascolto",
+  "noOfflineLibraryContent": "Nessun contenuto offline. Abilita modalità online oppure scarica playlist/brani per usare la libreria offline.",
+  "noPlaylistsAdded": "Nessuna playlist ancora aggiunta",
+  "noRadioStations": "Nessuna stazione radio disponibile",
+  "noSongsInPlaylist": "Nessun brano nella playlist",
+  "noSongsInQueue": "Nessun brano in coda",
+  "notYTlist": "Questo non è un ID playlist di YouTube valido",
+  "offlineMode": "Modalità offline",
+  "offlineModeDescription": "Disabilita le funzioni online e utilizza Musify completamente offline.",
+  "offlinePlaylists": "Playlist offline",
+  "offlineSongs": "Brani offline",
+  "openChosicExporter": "Apri l'esportatore Spotify di Chosic",
+  "others": "Altri",
+  "pasteCsv": "Incolla CSV",
+  "pause": "Pausa",
+  "pickImageFromDevice": "Scegli immagine dal dispositivo",
+  "pinToLibrary": "Aggiungi alla libreria",
+  "pinnedPlaylists": "Fissato",
+  "pinnedPlaylistsLimit": "Puoi fissare fino a 5 playlist o album",
+  "play": "Riproduci",
+  "playNext": "Riproduci successivo",
+  "playlist": "Playlist",
+  "playlistAlreadyDownloaded": "Playlist già scaricata",
+  "playlistAlreadyExists": "Playlist già esistente",
+  "playlistDownloaded": "Playlist scaricata",
+  "playlistEmpty": "La playlist è vuota",
+  "playlistFolders": "Cartelle playlist",
+  "playlistName": "Titolo playlist",
+  "playlistRemovedFromOffline": "Playlist rimossa dalla memoria offline",
+  "playlistUpdated": "Playlist aggiornata con successo",
+  "playlists": "Playlist",
+  "preferences": "Preferenze",
+  "provideIdOrNameError": "Inserisci un ID YouTube o un nome personalizzato della playlist",
+  "pureBlackTheme": "Tema nero puro",
+  "pureBlackThemeDescription": "Utilizzare uno sfondo nero puro in modalità scura per i display OLED.",
+  "queue": "Coda",
+  "radioStations": "Stazioni radio",
+  "recentlyPlayed": "Recentemente riprodotti",
+  "recentlyPlayedMsg": "Cronologia recenti cancellata",
+  "recommendedForYou": "Consigliati per te",
+  "recommendedSongs": "Brani consigliati",
+  "remove": "Rimuovi",
+  "removeFromFolder": "Rimuovi dalla cartella",
+  "removeFromLikedPlaylists": "Rimuovi dalle playlist preferite",
+  "removeFromLikedSongs": "Rimuovi dai brani preferiti",
+  "removeFromPlaylist": "Rimuovi dalla playlist",
+  "removeFromRecentlyPlayed": "Rimuovi da riprodotti di recente",
+  "removeOffline": "Rimuovi dai brani disponibili offline",
+  "removeOfflinePlaylist": "Rimuovi Playlist Offline",
+  "removeOfflinePlaylistConfirm": "Questo rimuoverà la playlist dalla memoria offline. I brani utilizzati in altre playlist saranno ancora disponibili.",
+  "removePlaylistQuestion": "Rimuovere questa playlist?",
+  "removeSearchQueryQuestion": "Rimuovere questa ricerca?",
+  "removedFromLikedSongs": "Rimosso da brani che ti piacciono",
+  "renameSong": "Rinomina brano",
+  "repeat": "Ripeti",
+  "replay": "Riproduci di nuovo",
+  "restoreError": "Errore durante il ripristino dei dati",
+  "restoreUserData": "Ripristina dati utente",
+  "restoredSuccess": "Dati ripristinati con successo",
+  "search": "Cerca",
+  "searchHistoryMsg": "Cronologia ricerche cancellata",
+  "selectDuration": "Seleziona durata",
+  "setTimer": "Imposta timer",
+  "settingChangedMsg": "Impostazioni aggiornate con successo",
+  "settings": "Impostazioni",
+  "share": "Condividi",
+  "shareRecap": "Condividi riepilogo",
+  "shareTimeMachineText": "Il mio riepilogo Musify",
+  "shuffle": "Riproduzione casuale",
+  "single": "Singolo",
+  "singlesAndEps": "Singoli ed EP",
+  "skipToNext": "Salta alla successiva",
+  "skipToPrevious": "Torna alla precedente",
+  "sleepTimer": "Timer di spegnimento",
+  "sleepTimerCancelled": "Timer di sospensione annullato",
+  "sleepTimerSet": "Timer di spegnimento impostato",
+  "songAdded": "Brano aggiunto con successo",
+  "songAddedToOffline": "Il brano è ora disponibile offline",
+  "songAlreadyInPlaylist": "Il brano è già nella playlist",
+  "songInfoCopied": "Informazioni brano copiate negli appunti",
+  "songRemoved": "Brano rimosso con successo",
+  "songRemovedFromOffline": "Il brano non è più disponibile offline",
+  "songs": "Brani",
+  "sponsorBlockDescription": "Salta i segmenti sponsorizzati nelle tracce supportate.",
+  "sponsorProject": "Sosteni il progetto",
+  "spotifyCsvHint": "Incolla qui il contenuto CSV",
+  "spotifyPlaylistAlreadyImporting": "Un'importazione è già in corso",
+  "spotifyPlaylistEmpty": "Scegliere prima un file CSV o incollare un contenuto CSV",
+  "spotifyPlaylistImportFailed": "Importazione della playlist non riuscita",
+  "spotifyPlaylistImportResult": "{found} di {total} brani importati",
+  "spotifyPlaylistImporting": "Importazione della playlist...",
+  "spotifyPlaylistInvalid": "Il CSV non contiene colonne Brano e Artista",
+  "spotifyPlaylistMissingSongs": "Brani non trovati",
+  "spotifyPlaylistNameHint": "Playlist Spotify importata",
+  "spotifyPlaylistProgress": "Ricerca {done} di {total}",
+  "suggestedArtists": "Artisti suggeriti",
+  "suggestedPlaylists": "Playlist suggerite",
+  "syncAllNow": "Sincronizza ora",
+  "syncAllNowDescription": "{count, plural, =1{With the paired device that is online} other{With the {count} paired devices online}}",
+  "syncNow": "Sincronizza",
+  "syncOnline": "{address} · Online",
+  "syncSyncedAll": "Sincronizzato con i tuoi dispositivi",
+  "syncThisDevice": "Questo dispositivo",
+  "syncTitle": "Sincronizzazione locale",
+  "syncData": "Scegli cosa sincronizzare",
+  "syncSelections": "Solo le categorie selezionate su entrambi i dispositivi vengono sincronizzate. Impostazioni e file scaricati rimangono sui rispettivi dispositivi.",
+  "syncFavourites": "Brani preferiti",
+  "syncPlaylists": "Playlist, cartelle e pin",
+  "syncRecent": "Riprodotti di recente",
+  "syncRecap": "Riepilogo ascolto",
+  "syncSearches": "Cronologia delle ricerche",
+  "syncRadio": "Stazioni radio preferite",
+  "syncPairTitle": "Associare con questo dispositivo?",
+  "syncPinInstructions": "Inserisci il PIN a sei cifre mostrato sull'altro dispositivo.",
+  "syncPairDescription": "{device} desidera associarsi. Digita il seguente PIN sull'altro dispositivo oppure annulla se non hai effettuato tu la richiesta.",
+  "syncUnchanged": "Nessun dato selezionato è stato modificato",
+  "syncOverNetwork": "Sincronizzazione tramite rete locale",
+  "syncOffDescription": "Sincronizza la tua libreria e riepilogo ascolti tra i tuoi dispositivi tramite Wi-Fi. Nessun account o server cloud necessari.",
+  "syncDevices": "Dispositivi",
+  "syncFindDevices": "Trova dispositivi su questa rete e associali.",
+  "syncLastSynced": "Ultima sincronizzazione: {time}",
+  "syncAutomatic": "Sincronizzazione automatica",
+  "syncAutomaticDescription": "Con dispositivi associati che sono online: all'avvio, subito dopo una modifica e ogni 30 minuti.",
+  "syncCouldNotStart": "Impossibile avviare la sincronizzazione locale",
+  "syncIsOff": "Attiva la sincronizzazione locale per rendere questo dispositivo visibile agli altri dispositivi Musify sulla stessa rete.",
+  "syncVisible": "Questo dispositivo è visibile ad altri dispositivi Musify sulla stessa rete.",
+  "syncNotVisible": "Non visibile in questo momento. Impossibile avviare la sincronizzazione locale.",
+  "syncScanAgain": "Esegui nuovamente la scansione",
+  "syncScanning": "Alla ricerca di dispositivi sulla rete...",
+  "syncConnecting": "Connessione...",
+  "syncPreparing": "Preparazione della tua libreria...",
+  "syncSending": "Invio all'altro dispositivo...",
+  "syncMerging": "Merging what came back...",
+  "syncSyncingWith": "Sincronizzazione con {device}",
+  "syncSyncedWith": "Sincronizzato con {device}",
+  "syncPairWith": "Associa con {device}",
+  "syncPairedWith": "Associato con {device}",
+  "syncPair": "Associa",
+  "syncDone": "Associazione completata",
+  "syncOfflineDevice": "Offline",
+  "syncNoDevices": "Nessun altro dispositivo Musify trovato. Attiva la sincronizzazione locale sull'altro dispositivo e assicurati che entrambi siano sulla stessa rete Wi-Fi.",
+  "syncForget": "Forget",
+  "syncForgetConfirm": "Forget {device}? You will need to pair again with a PIN before syncing with it.",
+  "syncForgetAll": "Forget all devices",
+  "syncForgetAllConfirm": "Forget every paired device? Each one will ask for a PIN again.",
+  "syncErrorNotRunning": "Attiva prima la sincronizzazione locale su questo dispositivo,",
+  "syncErrorIncorrectPin": "PIN errato. Controlla il codice mostrato su {device}.",
+  "syncErrorRejected": "{device} rejected the pairing.",
+  "syncErrorBusy": "{device} is busy with another pairing attempt. Wait a few seconds and try again.",
+  "syncErrorUntrusted": "{device} no longer trusts this device. Forget it in the device list, then pair again.",
+  "syncErrorUpdate": "Update Musify on both devices to use local sync.",
+  "syncErrorNoCategories": "Select at least one category that is enabled on both devices.",
+  "syncErrorTooLarge": "The selected data is too large. Choose fewer categories.",
+  "syncErrorUnreachable": "Could not reach {device}. Your data is safe; make sure both devices are on the same network.",
+  "syncErrorFailed": "Sync with {device} failed. Try again.",
+  "@syncAllNowDescription": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@syncOnline": {
+    "placeholders": {
+      "address": {
+        "type": "String"
+      }
+    }
+  },
+  "@syncPairDescription": {
+    "placeholders": {
+      "device": {
+        "type": "String"
+      }
+    }
+  },
+  "@syncLastSynced": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "@syncSyncingWith": {
+    "placeholders": {
+      "device": {
+        "type": "String"
+      }
+    }
+  },
+  "@syncSyncedWith": {
+    "placeholders": {
+      "device": {
+        "type": "String"
+      }
+    }
+  },
+  "@syncPairWith": {
+    "placeholders": {
+      "device": {
+        "type": "String"
+      }
+    }
+  },
+  "@syncPairedWith": {
+    "placeholders": {
+      "device": {
+        "type": "String"
+      }
+    }
+  },
+  "@syncForgetConfirm": {
+    "placeholders": {
+      "device": {
+        "type": "String"
+      }
+    }
+  },
+  "@syncErrorIncorrectPin": {
+    "placeholders": {
+      "device": {
+        "type": "String"
+      }
+    }
+  },
+  "@syncErrorRejected": {
+    "placeholders": {
+      "device": {
+        "type": "String"
+      }
+    }
+  },
+  "@syncErrorBusy": {
+    "placeholders": {
+      "device": {
+        "type": "String"
+      }
+    }
+  },
+  "@syncErrorUntrusted": {
+    "placeholders": {
+      "device": {
+        "type": "String"
+      }
+    }
+  },
+  "@syncErrorUnreachable": {
+    "placeholders": {
+      "device": {
+        "type": "String"
+      }
+    }
+  },
+  "@syncErrorFailed": {
+    "placeholders": {
+      "device": {
+        "type": "String"
+      }
+    }
+  },
+  "syncedLyrics": "Synced lyrics",
+  "syncedLyricsDescription": "Highlight the current line and scroll along with the song when timed lyrics are available.",
+  "tapToView": "Premi per vedere",
+  "themeMode": "Modalità tema",
+  "themeModeDark": "Scuro",
+  "themeModeLight": "Chiaro",
+  "themeModeSystem": "Sistema",
+  "timeMachine": "Time Macchine",
+  "tools": "Strumenti",
+  "topSongs": "Brani in evidenza",
+  "translate": "Translate",
+  "translateDescription": "Help translate Musify into your language on Crowdin.",
+  "understand": "Capisco",
+  "undo": "Annulla",
+  "unpinFromLibrary": "Sblocca dalla libreria",
+  "update": "Aggiorna",
+  "useProxy": "Usa proxy",
+  "useProxyDescription": "Usa il proxy solo per eventuali errori di streaming, se non necessario potrebbe interrompere la riproduzione.",
+  "userPlaylists": "Playlist utente",
+  "yes": "Sì",
+  "youtubePlaylistLinkOrId": "Link o ID della playlist YouTube"
+}
