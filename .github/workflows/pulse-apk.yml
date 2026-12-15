@@ -1,0 +1,63 @@
+name: Pulse debug APK
+
+on:
+  push:
+    branches:
+      - freebuff/faa2be3a5060497b9822e390
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    name: Build and publish debug APK
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: 'zulu'
+          java-version: '17'
+
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.gradle/caches
+            ~/.gradle/wrapper
+          key: ${{ runner.os }}-gradle-${{ hashFiles('**/*.gradle*') }}
+          restore-keys: |
+            ${{ runner.os }}-gradle-
+
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: 'stable'
+
+      - name: Get dependencies and generate localizations
+        run: |
+          flutter pub get
+          flutter gen-l10n
+
+      - name: Run gapless and crossfade tests
+        run: flutter test test/gapless_playback_test.dart test/crossfade_test.dart test/stream_failure_recovery_test.dart
+
+      - name: Build debug APK
+        run: flutter build apk --debug --flavor github
+
+      - name: Upload APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: Musify-pulse-debug-apk
+          path: build/app/outputs/flutter-apk/app-github-debug.apk
+
+      - name: Publish APK to release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: pulse-debug-apk
+          name: Pulse debug APK
+          body: Debug APK built from ${{ github.sha }} on the Pulse branch.
+          prerelease: true
+          overwrite_files: true
+          files: build/app/outputs/flutter-apk/app-github-debug.apk
